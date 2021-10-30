@@ -1,4 +1,4 @@
-h1. Lenguaje Ñ
+## Inicio
 
 Ésta es la documentación del **Lenguaje Ñ**.
 
