@@ -1,3 +1,5 @@
+El **Lenguaje Ñ** está escrito en `C++` usando el sistema de construcción [`CMake`](https://cmake.org/). Antes de empezar, debes instalar `CMake` y un compilador de `C++` moderno para poder construir tanto las diferentes partes de **Ñ** como sus dependencias. Además, para obtener el código de los repositorios debes instalar [`git`](https://git-scm.com/).
+
 ### **Instala las dependencias**
 
 Para construir el **Lenguaje Ñ** necesitarás las bibliotecas [`LLVM`](https://llvm.org/) y [`docopt.cpp`](https://github.com/docopt/docopt.cpp):
