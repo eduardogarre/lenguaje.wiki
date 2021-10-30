@@ -1,5 +1,3 @@
-## Inicio
-
 Ésta es la documentación del **Lenguaje Ñ**.
 
 La página principal del proyecto es http://lenguajeñ.com.
